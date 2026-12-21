@@ -1,0 +1,82 @@
+feature,pandas_dtype,semantic_type,missing_count,missing_percent,missing_meaning
+Id,int64,Identifier,0,0.0,No missing values observed
+MSSubClass,int64,Nominal categorical,0,0.0,No missing values observed
+MSZoning,str,Nominal categorical,0,0.0,No missing values observed
+LotFrontage,float64,Numeric measure/count/year,259,17.74,Unknown/unrecorded; impute from the training fold
+LotArea,int64,Numeric measure/count/year,0,0.0,No missing values observed
+Street,str,Nominal categorical,0,0.0,No missing values observed
+Alley,str,Nominal categorical,1369,93.77,None (no alley access)
+LotShape,str,Ordinal categorical,0,0.0,No missing values observed
+LandContour,str,Nominal categorical,0,0.0,No missing values observed
+Utilities,str,Ordinal categorical,0,0.0,No missing values observed
+LotConfig,str,Nominal categorical,0,0.0,No missing values observed
+LandSlope,str,Ordinal categorical,0,0.0,No missing values observed
+Neighborhood,str,Nominal categorical,0,0.0,No missing values observed
+Condition1,str,Nominal categorical,0,0.0,No missing values observed
+Condition2,str,Nominal categorical,0,0.0,No missing values observed
+BldgType,str,Nominal categorical,0,0.0,No missing values observed
+HouseStyle,str,Nominal categorical,0,0.0,No missing values observed
+OverallQual,int64,Ordinal categorical,0,0.0,No missing values observed
+OverallCond,int64,Ordinal categorical,0,0.0,No missing values observed
+YearBuilt,int64,Numeric measure/count/year,0,0.0,No missing values observed
+YearRemodAdd,int64,Numeric measure/count/year,0,0.0,No missing values observed
+RoofStyle,str,Nominal categorical,0,0.0,No missing values observed
+RoofMatl,str,Nominal categorical,0,0.0,No missing values observed
+Exterior1st,str,Nominal categorical,0,0.0,No missing values observed
+Exterior2nd,str,Nominal categorical,0,0.0,No missing values observed
+MasVnrType,str,Nominal categorical,872,59.73,Mixed: zero veneer area means none; positive or missing area leaves type unknown
+MasVnrArea,float64,Numeric measure/count/year,8,0.55,Unknown/unrecorded; impute from the training fold
+ExterQual,str,Ordinal categorical,0,0.0,No missing values observed
+ExterCond,str,Ordinal categorical,0,0.0,No missing values observed
+Foundation,str,Nominal categorical,0,0.0,No missing values observed
+BsmtQual,str,Ordinal categorical,37,2.53,None (no basement)
+BsmtCond,str,Ordinal categorical,37,2.53,None (no basement)
+BsmtExposure,str,Ordinal categorical,38,2.6,Mixed: 37 rows have no basement; one basement row has unknown exposure
+BsmtFinType1,str,Nominal categorical,37,2.53,None (no basement)
+BsmtFinSF1,int64,Numeric measure/count/year,0,0.0,No missing values observed
+BsmtFinType2,str,Nominal categorical,38,2.6,Mixed: 37 rows have no basement; one basement row has unknown type
+BsmtFinSF2,int64,Numeric measure/count/year,0,0.0,No missing values observed
+BsmtUnfSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+TotalBsmtSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+Heating,str,Nominal categorical,0,0.0,No missing values observed
+HeatingQC,str,Ordinal categorical,0,0.0,No missing values observed
+CentralAir,str,Ordinal categorical,0,0.0,No missing values observed
+Electrical,str,Nominal categorical,1,0.07,Unknown/unrecorded; impute from the training fold
+1stFlrSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+2ndFlrSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+LowQualFinSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+GrLivArea,int64,Numeric measure/count/year,0,0.0,No missing values observed
+BsmtFullBath,int64,Numeric measure/count/year,0,0.0,No missing values observed
+BsmtHalfBath,int64,Numeric measure/count/year,0,0.0,No missing values observed
+FullBath,int64,Numeric measure/count/year,0,0.0,No missing values observed
+HalfBath,int64,Numeric measure/count/year,0,0.0,No missing values observed
+BedroomAbvGr,int64,Numeric measure/count/year,0,0.0,No missing values observed
+KitchenAbvGr,int64,Numeric measure/count/year,0,0.0,No missing values observed
+KitchenQual,str,Ordinal categorical,0,0.0,No missing values observed
+TotRmsAbvGrd,int64,Numeric measure/count/year,0,0.0,No missing values observed
+Functional,str,Ordinal categorical,0,0.0,No missing values observed
+Fireplaces,int64,Numeric measure/count/year,0,0.0,No missing values observed
+FireplaceQu,str,Ordinal categorical,690,47.26,None (no fireplace)
+GarageType,str,Nominal categorical,81,5.55,None (no garage)
+GarageYrBlt,float64,Numeric measure/count/year,81,5.55,None (no garage; missing rows have no GarageType)
+GarageFinish,str,Ordinal categorical,81,5.55,None (no garage)
+GarageCars,int64,Numeric measure/count/year,0,0.0,No missing values observed
+GarageArea,int64,Numeric measure/count/year,0,0.0,No missing values observed
+GarageQual,str,Ordinal categorical,81,5.55,None (no garage)
+GarageCond,str,Ordinal categorical,81,5.55,None (no garage)
+PavedDrive,str,Ordinal categorical,0,0.0,No missing values observed
+WoodDeckSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+OpenPorchSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
+EnclosedPorch,int64,Numeric measure/count/year,0,0.0,No missing values observed
+3SsnPorch,int64,Numeric measure/count/year,0,0.0,No missing values observed
+ScreenPorch,int64,Numeric measure/count/year,0,0.0,No missing values observed
+PoolArea,int64,Numeric measure/count/year,0,0.0,No missing values observed
+PoolQC,str,Ordinal categorical,1453,99.52,None (no pool)
+Fence,str,Nominal categorical,1179,80.75,None (no fence)
+MiscFeature,str,Nominal categorical,1406,96.3,None (no miscellaneous feature)
+MiscVal,int64,Numeric measure/count/year,0,0.0,No missing values observed
+MoSold,int64,Nominal categorical,0,0.0,No missing values observed
+YrSold,int64,Numeric measure/count/year,0,0.0,No missing values observed
+SaleType,str,Nominal categorical,0,0.0,No missing values observed
+SaleCondition,str,Nominal categorical,0,0.0,No missing values observed
+SalePrice,int64,Target (numeric),0,0.0,No missing values observed

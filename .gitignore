@@ -1,0 +1,30 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Kaggle dataset files (download separately; do not commit)
+/data/
+/house-prices-advanced-regression-techniques/
+/data.placeholder
+
+# Temporary and local files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.log
+.DS_Store
+Thumbs.db
