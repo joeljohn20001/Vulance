@@ -32,9 +32,9 @@ Foundation,str,Nominal categorical,0,0.0,No missing values observed
 BsmtQual,str,Ordinal categorical,37,2.53,None (no basement)
 BsmtCond,str,Ordinal categorical,37,2.53,None (no basement)
 BsmtExposure,str,Ordinal categorical,38,2.6,Mixed: 37 rows have no basement; one basement row has unknown exposure
-BsmtFinType1,str,Nominal categorical,37,2.53,None (no basement)
+BsmtFinType1,str,Ordinal categorical,37,2.53,None (no basement)
 BsmtFinSF1,int64,Numeric measure/count/year,0,0.0,No missing values observed
-BsmtFinType2,str,Nominal categorical,38,2.6,Mixed: 37 rows have no basement; one basement row has unknown type
+BsmtFinType2,str,Ordinal categorical,38,2.6,Mixed: 37 rows have no basement; one basement row has unknown type
 BsmtFinSF2,int64,Numeric measure/count/year,0,0.0,No missing values observed
 BsmtUnfSF,int64,Numeric measure/count/year,0,0.0,No missing values observed
 TotalBsmtSF,int64,Numeric measure/count/year,0,0.0,No missing values observed

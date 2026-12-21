@@ -19,6 +19,8 @@ ORDINAL_CATEGORIES = {
     "BsmtQual": ["None", "Po", "Fa", "TA", "Gd", "Ex"],
     "BsmtCond": ["None", "Po", "Fa", "TA", "Gd", "Ex"],
     "BsmtExposure": ["None", "No", "Mn", "Av", "Gd"],
+    "BsmtFinType1": ["None", "Unf", "LwQ", "Rec", "BLQ", "ALQ", "GLQ"],
+    "BsmtFinType2": ["None", "Unf", "LwQ", "Rec", "BLQ", "ALQ", "GLQ"],
     "HeatingQC": ["Po", "Fa", "TA", "Gd", "Ex"],
     "CentralAir": ["N", "Y"],
     "KitchenQual": ["Po", "Fa", "TA", "Gd", "Ex"],
@@ -35,6 +37,8 @@ ORDINAL_NO_FEATURE = {
     "BsmtQual",
     "BsmtCond",
     "BsmtExposure",
+    "BsmtFinType1",
+    "BsmtFinType2",
     "FireplaceQu",
     "GarageFinish",
     "GarageQual",
@@ -44,8 +48,6 @@ ORDINAL_NO_FEATURE = {
 
 NOMINAL_NO_FEATURE = {
     "Alley",
-    "BsmtFinType1",
-    "BsmtFinType2",
     "Fence",
     "GarageType",
     "MasVnrType",
