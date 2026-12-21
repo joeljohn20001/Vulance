@@ -1,0 +1,5 @@
+Model,Mean RMSE,Std RMSE,MAE,R2,Best Parameters
+Linear Regression,37674.881385983565,15379.723406844647,20107.11108832345,0.7374364849702246,"[{}, {}, {}, {}, {}]"
+Ridge,36098.333129860446,17335.13568645701,17667.69923125193,0.7457348439192304,"[{'model__alpha': 100}, {'model__alpha': 100}, {'model__alpha': 1}, {'model__alpha': 100}, {'model__alpha': 100}]"
+Lasso,37795.615486076174,18725.379302271584,17607.29837533689,0.7178994735738832,"[{'model__alpha': 1}, {'model__alpha': 1}, {'model__alpha': 1}, {'model__alpha': 1}, {'model__alpha': 1}]"
+ElasticNet,35323.14399494736,15595.215911329758,17572.059354679797,0.7635983447309098,"[{'model__alpha': 0.1, 'model__l1_ratio': 0.2}, {'model__alpha': 0.1, 'model__l1_ratio': 0.5}, {'model__alpha': 0.01, 'model__l1_ratio': 0.5}, {'model__alpha': 1, 'model__l1_ratio': 0.8}, {'model__alpha': 0.1, 'model__l1_ratio': 0.2}]"

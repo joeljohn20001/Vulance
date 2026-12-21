@@ -1,0 +1,14 @@
+Feature,Description
+TotalSF,Total basement and floor area
+TotalBathrooms,Combined full and half bathrooms
+HouseAge,Age of property at sale
+RemodelAge,Years since last remodeling
+TotalPorchSF,Combined porch area
+TotalOutdoorSF,Combined outdoor living area
+QualityArea,Overall quality multiplied by living area
+GarageQualityArea,Garage quality multiplied by garage area
+BasementQualityArea,Basement quality multiplied by basement area
+TotalRooms,Number of rooms above ground
+HasGarage,Garage availability indicator
+HasBasement,Basement availability indicator
+AreaPerRoom,Living area divided by room count
