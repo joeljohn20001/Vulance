@@ -5,7 +5,7 @@
 - Training shape: 1460 rows x 81 columns.
 - Test shape: 1459 rows x 80 columns.
 - The target is `SalePrice`; `Id` is an identifier and excluded from predictors.
-- Source dictionary: `data/data_description.txt`.
+- Source dictionary: `data/raw/data_description.txt`.
 
 ## Feature dictionary
 
@@ -120,6 +120,6 @@ The notebook flags records above 4,000 square feet of above-grade living area fo
 - **Nominal categories:** `OneHotEncoder(handle_unknown="ignore")`; no arbitrary order is imposed. Structural absences become a `None` level. Other missing categories use the training-fold mode.
 - **Skew correction and scaling:** Yeo-Johnson `PowerTransformer` followed by `StandardScaler` for numeric measures/counts; quality/condition ordinals are scaled without skew correction. Both transformations learn parameters only in `fit`.
 - **Conditional absence:** `MasVnrType`, `BsmtExposure`, and `BsmtFinType2` use related area fields to distinguish no feature from unknown category; unknown values use a training-fold mode.
-- **Leakage safeguard:** keep all preprocessing inside the estimator passed to cross-validation. `tests/test_no_leakage.py` checks that the actual preprocessor sees only each training fold's row indices.
+- **Leakage safeguard:** keep all preprocessing inside the estimator passed to cross-validation. `modules/module_01_data_audit/tests/test_no_leakage.py` checks that the actual preprocessor sees only each training fold's row indices.
 
 No regression model is trained and no predictions or model-performance results are reported here.

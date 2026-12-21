@@ -15,9 +15,9 @@ ENV/
 # Jupyter
 .ipynb_checkpoints/
 
-# Kaggle dataset files (download separately; do not commit)
-/data/
-/house-prices-advanced-regression-techniques/
+# Kaggle raw data (download separately; do not commit)
+/data/raw/*
+!/data/raw/.gitkeep
 /data.placeholder
 
 # Temporary and local files

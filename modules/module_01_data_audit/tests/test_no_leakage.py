@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import sys
+from pathlib import Path
 from typing import ClassVar
 
 import numpy as np
@@ -11,7 +13,9 @@ from sklearn.dummy import DummyRegressor
 from sklearn.model_selection import KFold, cross_validate
 from sklearn.pipeline import Pipeline
 
-from src.preprocessing import StructuralCategoryResolver, build_preprocessor
+MODULE_SRC = Path(__file__).resolve().parents[1] / "src"
+sys.path.insert(0, str(MODULE_SRC))
+from preprocessing import StructuralCategoryResolver, build_preprocessor
 
 
 class FitRowRecorder(BaseEstimator, TransformerMixin):
