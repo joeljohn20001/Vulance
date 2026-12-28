@@ -1,0 +1,147 @@
+{
+  "source": "Existing Stage 2 outer-fold results; no tuning was rerun for this report.",
+  "outer_fold_parameters": {
+    "KNN": {
+      "fold_1": {
+        "model__n_neighbors": 13,
+        "model__p": 1,
+        "model__weights": "distance"
+      },
+      "fold_2": {
+        "model__n_neighbors": 13,
+        "model__p": 1,
+        "model__weights": "distance"
+      },
+      "fold_3": {
+        "model__n_neighbors": 13,
+        "model__p": 1,
+        "model__weights": "distance"
+      },
+      "fold_4": {
+        "model__n_neighbors": 13,
+        "model__p": 1,
+        "model__weights": "distance"
+      },
+      "fold_5": {
+        "model__n_neighbors": 13,
+        "model__p": 1,
+        "model__weights": "distance"
+      }
+    },
+    "Random Forest": {
+      "fold_1": {
+        "model__max_depth": 30,
+        "model__max_features": 0.7,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 3,
+        "model__n_estimators": 341
+      },
+      "fold_2": {
+        "model__max_depth": 30,
+        "model__max_features": 0.7,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 3,
+        "model__n_estimators": 341
+      },
+      "fold_3": {
+        "model__max_depth": 30,
+        "model__max_features": 0.7,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 3,
+        "model__n_estimators": 341
+      },
+      "fold_4": {
+        "model__max_depth": 30,
+        "model__max_features": 0.7,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 3,
+        "model__n_estimators": 341
+      },
+      "fold_5": {
+        "model__max_depth": 30,
+        "model__max_features": 0.7,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 3,
+        "model__n_estimators": 341
+      }
+    },
+    "XGBoost": {
+      "fold_1": {
+        "model__colsample_bytree": 0.71692347370813,
+        "model__learning_rate": 0.10544567419342876,
+        "model__max_depth": 3,
+        "model__n_estimators": 341,
+        "model__reg_lambda": 9.822263016087534,
+        "model__subsample": 0.8852444528883149
+      },
+      "fold_2": {
+        "model__colsample_bytree": 0.71692347370813,
+        "model__learning_rate": 0.10544567419342876,
+        "model__max_depth": 3,
+        "model__n_estimators": 341,
+        "model__reg_lambda": 9.822263016087534,
+        "model__subsample": 0.8852444528883149
+      },
+      "fold_3": {
+        "model__colsample_bytree": 0.71692347370813,
+        "model__learning_rate": 0.10544567419342876,
+        "model__max_depth": 3,
+        "model__n_estimators": 341,
+        "model__reg_lambda": 9.822263016087534,
+        "model__subsample": 0.8852444528883149
+      },
+      "fold_4": {
+        "model__colsample_bytree": 0.71692347370813,
+        "model__learning_rate": 0.10544567419342876,
+        "model__max_depth": 3,
+        "model__n_estimators": 341,
+        "model__reg_lambda": 9.822263016087534,
+        "model__subsample": 0.8852444528883149
+      },
+      "fold_5": {
+        "model__colsample_bytree": 0.71692347370813,
+        "model__learning_rate": 0.10544567419342876,
+        "model__max_depth": 3,
+        "model__n_estimators": 341,
+        "model__reg_lambda": 9.822263016087534,
+        "model__subsample": 0.8852444528883149
+      }
+    },
+    "Ridge": {
+      "fold_1": {
+        "model__alpha": 10
+      },
+      "fold_2": {
+        "model__alpha": 10
+      },
+      "fold_3": {
+        "model__alpha": 10
+      },
+      "fold_4": {
+        "model__alpha": 10
+      },
+      "fold_5": {
+        "model__alpha": 10
+      }
+    }
+  },
+  "ensembles": {
+    "Simple Averaging": {
+      "weights": {
+        "KNN": 0.3333333333333333,
+        "Random Forest": 0.3333333333333333,
+        "XGBoost": 0.3333333333333333
+      }
+    },
+    "Stacking": {
+      "meta_model": "Ridge",
+      "meta_model_alpha": 1.0,
+      "base_model_hyperparameters": "Tuned inside each inner CV split; specific inner-split parameters were not persisted."
+    }
+  },
+  "notes": [
+    "KNN leaf_size was not included in the saved best parameters; the estimator default was used.",
+    "XGBoost min_child_weight and reg_alpha were not included in the saved best parameters; estimator defaults were used.",
+    "Training times were not recorded in the existing result files."
+  ]
+}
